@@ -509,3 +509,8 @@ or `null` when the NSA advertises none. `roles` lists the NSA's feature types.
   ...
 ]
 ```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions made with AI tools are welcome, but a human
+must review, test and stand behind them.

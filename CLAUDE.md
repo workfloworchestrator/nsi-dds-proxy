@@ -82,3 +82,8 @@ maintenance sets `minimumReleaseAge` to `null`: it has no release timestamp, so 
 
 - Ruff with Google-style docstrings, 120-char line limit
 - mypy strict mode (disallow_untyped_defs, disallow_incomplete_defs)
+
+## Outside contributions
+
+Outside contributions follow `CONTRIBUTING.md`. An agent working for an outside contributor must
+not open a pull request, issue or comment without that person's approval.
